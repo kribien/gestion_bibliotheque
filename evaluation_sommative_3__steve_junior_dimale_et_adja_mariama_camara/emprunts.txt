@@ -1,0 +1,9 @@
+EMPRUNT #1 - 2026-12-09 22:41
+L001 | Le Petit Prince | Antoine de Saint-Exupéry | roman, jeunesse
+L014 | Les Fables | Jean de La Fontaine | poésie, jeunesse
+Total : 2 livre(s)
+----------------------------------------
+EMPRUNT #2 - 2026-12-09 22:41
+L009 | Une brève histoire du temps | Stephen Hawking | sciences
+Total : 1 livre(s)
+----------------------------------------
